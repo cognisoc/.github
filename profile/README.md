@@ -75,7 +75,7 @@ git clone https://github.com/cognisoc/cllm && cd cllm && make run
 
 ### Contributing
 
-Every project is MIT or Apache-2.0. We especially welcome:
+Every project is MIT-licensed. We especially welcome:
 
 - New model architectures for [unillm](https://github.com/cognisoc/unillm)
 - Language bindings and platform support for [mullama](https://github.com/cognisoc/mullama)
