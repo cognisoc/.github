@@ -16,7 +16,7 @@ Cloud LLM APIs charge per token, require sending your data to third parties, and
 
 **We embed, not just serve.** Load a model inside your Python, Rust, Go, PHP, Node.js, Dart, or C app and call it like a function. No HTTP. No sidecar. No daemon. Zero overhead. Or spin up an OpenAI-compatible server when you actually need one.
 
-**We're polyglot by design.** Six native language bindings, not wrappers around REST. PHP developers get the same first-class inference as Rust developers. That's rare — and intentional.
+**We're polyglot by design.** Native, in-process inference for Python, Node.js, Go, PHP, Rust, C/C++, **.NET**, and Dart — not wrappers around REST. A PHP or C# developer gets the same first-class inference as a Rust developer. That's rare — and intentional.
 
 ---
 
@@ -25,6 +25,7 @@ Cloud LLM APIs charge per token, require sending your data to third parties, and
 | | Project | Strength |
 |:--|:--------|:---------|
 | **[mullama](https://github.com/cognisoc/mullama)** | Local LLM server & library | Drop-in Ollama replacement. **6 native language bindings** (Python, Node.js, Go, PHP, Rust, C/C++). OpenAI + Anthropic API compatible. Embed in-process or run as a server — your choice. |
+| **[llmdot](https://github.com/cognisoc/llmdot)** | .NET inference (C#) | Run local GGUF models from **.NET** — one NuGet package, in-process, no Python and no external server. Plugs into `Microsoft.Extensions.AI`. The first-class local LLM story for C#. |
 | **[llamafu](https://github.com/cognisoc/llamafu)** | Mobile inference (Flutter) | Run LLMs **directly on iOS and Android** via FFI. Vision, tool calling, streaming, LoRA hot-swapping. No cloud, no latency, complete privacy. Works offline. |
 | **[unillm](https://github.com/cognisoc/unillm)** | Inference runtime (Rust) | **47 model architectures** through three composable abstractions. Hybrid KV cache (RadixAttention + PagedAttention). Continuous batching. Loads SafeTensors, GGUF, and PyTorch weights. |
 | **[cllm](https://github.com/cognisoc/cllm)** | Bare-metal unikernel (C) | **No operating system.** Boots directly on x86 hardware, initializes a NIC driver, and serves inference over HTTP. The kernel *is* the application. |
@@ -57,6 +58,9 @@ pip install mullama && mullama run llama3.2:1b "Explain gravity"
 # Mobile (Flutter)
 flutter pub add llamafu
 
+# .NET (NuGet)
+dotnet add package Llmdot.Core
+
 # Rust runtime
 cargo add mullama
 
@@ -78,5 +82,8 @@ Every project is MIT or Apache-2.0. We especially welcome:
 - Mobile optimizations for [llamafu](https://github.com/cognisoc/llamafu)
 - Educational content and tests for [zigllm](https://github.com/cognisoc/zigllm)
 - Driver and inference work for [cllm](https://github.com/cognisoc/cllm)
+- .NET APIs and NuGet packaging for [llmdot](https://github.com/cognisoc/llmdot)
 
-**[cognisoc.com](https://cognisoc.com)**
+---
+
+🌐 **[cognisoc.com](https://www.cognisoc.com)** · 📚 **[docs.cognisoc.com](https://docs.cognisoc.com)** · ✉️ **contact@cognisoc.com**
